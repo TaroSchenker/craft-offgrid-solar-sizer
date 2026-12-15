@@ -1,0 +1,13 @@
+{#
+  Off-Grid Solar & Battery Sizer — Craft CMS 4 & 5 Site Template
+  100% offline, zero external requests, zero unsolicited frontend credit links.
+  Usage: {% include 'offgrid-solar-sizer/widget' with { defaultTab: 'battery', theme: 'blueprint' } %}
+#}
+{% set _gwOpts = {
+    defaultTab: defaultTab ?? 'battery',
+    defaultVoltage: defaultVoltage ?? 12,
+    defaultChemistry: defaultChemistry ?? 'lifepo4',
+    theme: theme ?? 'blueprint',
+    title: title ?? 'Off-Grid Solar & Battery Sizer'
+} %}
+{{ craft.offgridSolarSizer.render(_gwOpts) }}

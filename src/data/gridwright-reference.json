@@ -1,0 +1,110 @@
+{
+  "schemaVersion": "1.0.0",
+  "disclaimer": "Preliminary planning estimates only. Calculations do not replace NEC/IEC code verification, licensed electrical engineering sign-off, or local AHJ (Authority Having Jurisdiction) inspection.",
+  "batteryChemistries": {
+    "lifepo4": {
+      "label": "LiFePO4 (80% DoD)",
+      "nominalPer12V": 12.8,
+      "recommendedDod": 0.8,
+      "peukertExponent": 1.0,
+      "chargeEfficiency": 0.95
+    },
+    "agm": {
+      "label": "AGM (50% DoD)",
+      "nominalPer12V": 12.0,
+      "recommendedDod": 0.5,
+      "peukertExponent": 1.15,
+      "chargeEfficiency": 0.85
+    },
+    "lead_acid": {
+      "label": "Lead Acid (50% DoD)",
+      "nominalPer12V": 12.0,
+      "recommendedDod": 0.5,
+      "peukertExponent": 1.15,
+      "chargeEfficiency": 0.85
+    }
+  },
+  "solarConstants": {
+    "panelDerateNrelPvWatts": 0.86,
+    "mpptEfficiency": 0.95,
+    "pwmEfficiency": 0.75,
+    "defaultSystemEfficiency": 0.8,
+    "defaultVocTempCoeffPctPerC": -0.3,
+    "stcTempC": 25.0,
+    "mpptRatingsV": [75, 100, 150, 250, 450, 600]
+  },
+  "inverterConstants": {
+    "pureSineEfficiency": 0.9,
+    "modifiedSineEfficiency": 0.85,
+    "headroomFactor": 1.25,
+    "surgeMultiple": 2.0,
+    "standardSizesW": [300, 500, 1000, 1500, 2000, 3000, 4000, 5000, 6000, 8000, 10000, 12000]
+  },
+  "commonBatterySizesAh": [50, 100, 150, 200, 280, 300, 400],
+  "defaultLoadPreset": [
+    { "name": "LED Lighting", "watts": 30, "hours": 5, "qty": 1, "loadType": "dc" },
+    { "name": "12V Compressor Fridge", "watts": 45, "hours": 10, "qty": 1, "loadType": "dc" },
+    { "name": "Laptop & Router", "watts": 50, "hours": 8, "qty": 1, "loadType": "ac" }
+  ],
+  "wireConstants": {
+    "continuousFactor": 1.25,
+    "metresPerFoot": 0.3048,
+    "ratedHoursPeukert": 20,
+    "awgOrder": ["18", "16", "14", "12", "10", "8", "6", "4", "3", "2", "1", "1/0", "2/0", "3/0", "4/0"],
+    "resistanceOhmsPer1000Ft75C": {
+      "18": { "copper": 7.77, "aluminum": 12.8 },
+      "16": { "copper": 4.89, "aluminum": 8.05 },
+      "14": { "copper": 3.07, "aluminum": 5.06 },
+      "12": { "copper": 1.93, "aluminum": 3.18 },
+      "10": { "copper": 1.21, "aluminum": 2.0 },
+      "8": { "copper": 0.764, "aluminum": 1.26 },
+      "6": { "copper": 0.491, "aluminum": 0.808 },
+      "4": { "copper": 0.308, "aluminum": 0.508 },
+      "3": { "copper": 0.245, "aluminum": 0.403 },
+      "2": { "copper": 0.194, "aluminum": 0.319 },
+      "1": { "copper": 0.154, "aluminum": 0.253 },
+      "1/0": { "copper": 0.122, "aluminum": 0.201 },
+      "2/0": { "copper": 0.0967, "aluminum": 0.159 },
+      "3/0": { "copper": 0.0766, "aluminum": 0.126 },
+      "4/0": { "copper": 0.0608, "aluminum": 0.1 }
+    },
+    "copperAmpacity75C": {
+      "bundled": {
+        "18": 6,
+        "16": 8,
+        "14": 15,
+        "12": 20,
+        "10": 30,
+        "8": 50,
+        "6": 65,
+        "4": 85,
+        "3": 100,
+        "2": 115,
+        "1": 130,
+        "1/0": 150,
+        "2/0": 175,
+        "3/0": 200,
+        "4/0": 230
+      },
+      "open_air": {
+        "18": 6,
+        "16": 8,
+        "14": 15,
+        "12": 20,
+        "10": 30,
+        "8": 65,
+        "6": 95,
+        "4": 125,
+        "3": 145,
+        "2": 170,
+        "1": 195,
+        "1/0": 230,
+        "2/0": 265,
+        "3/0": 310,
+        "4/0": 360
+      }
+    },
+    "standardFuseSizesA": [1, 2, 3, 4, 5, 6, 7.5, 10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80, 90, 100, 110, 125, 150, 175, 200, 225, 250, 300, 350, 400, 450, 500, 600],
+    "iecSizesMm2": [0.5, 0.75, 1, 1.5, 2.5, 4, 6, 10, 16, 25, 35, 50, 70, 95, 120, 150, 185, 240, 300]
+  }
+}
