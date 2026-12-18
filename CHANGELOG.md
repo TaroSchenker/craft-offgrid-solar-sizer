@@ -2,6 +2,11 @@
 
 All notable changes to **Off-Grid Solar & Battery Sizer** (`gridwright/craft-offgrid-solar-sizer`) are documented in this file.
 
+## 1.0.1 - 2026-12-18
+
+### Changed
+- `extra.developer` and `extra.developerUrl` in `composer.json` now name the publishing Craft Console organization (Known by One, https://knownbyone.com), as the Plugin Store requires. No code changes.
+
 ## 1.0.0 - 2026-12-15
 
 ### Added

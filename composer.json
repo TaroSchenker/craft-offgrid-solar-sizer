@@ -2,7 +2,7 @@
   "name": "gridwright/craft-offgrid-solar-sizer",
   "description": "100% offline off-grid solar & power engineering calculator (Load Audit, Solar Array & MPPT Cold Voc, Battery Bank & Runtime, Inverter Sizer, and DC/AC Wire Gauge & Voltage Drop) for Craft CMS 4 & 5.",
   "type": "craft-plugin",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
   "homepage": "https://gridwright.com/",
   "keywords": [
@@ -42,8 +42,8 @@
   "extra": {
     "name": "Off-Grid Solar & Battery Sizer",
     "handle": "offgrid-solar-sizer",
-    "developer": "GridWright",
-    "developerUrl": "https://gridwright.com/",
+    "developer": "Known by One",
+    "developerUrl": "https://knownbyone.com",
     "documentationUrl": "https://gridwright.com/guides/complete-off-grid-solar-guide",
     "changelogUrl": "https://raw.githubusercontent.com/TaroSchenker/craft-offgrid-solar-sizer/main/CHANGELOG.md",
     "hasCpSettings": false,
